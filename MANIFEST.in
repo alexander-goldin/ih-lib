@@ -1,0 +1,5 @@
+recursive-include include *.hpp
+recursive-include src *.cpp
+recursive-include examples *.py
+recursive-include tests *.py
+include README.md

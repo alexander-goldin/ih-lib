@@ -4,13 +4,13 @@ import os
 
 # Library information
 LIB_NAME = "ih"
-VERSION = "0.1.0"
+VERSION = "0.3.0"
 
 # C++ extension
 ext_modules = [
     Pybind11Extension(
         f"{LIB_NAME}._core",
-        ["src/entropy_core.cpp", "src/entropy_module.cpp", "src/rule_finder.cpp"],
+        ["src/entropy_core.cpp", "src/entropy_module.cpp", "src/rule_finder.cpp", "src/alphabet_finder.cpp"],
         include_dirs=["include"],
         cxx_std=17,
     ),
